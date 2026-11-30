@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | North Star Bakery</title>
+</head>
+<body>
+  <header>
+    <img src="Bakery_c/bakery-logo_c.png"
+         alt="North Star Bakery logo" width="320" style="max-width:100%;height:auto;">
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact and Pre-orders</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact and Pre-orders</h1>
+    <section>
+      <h2>Send a Request</h2>
+      <p>Required fields are marked with an asterisk (*).</p>
+      <p>This demonstration form does not send requests to the bakery.</p>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Contact Information</legend>
+          <p><label for="name">Name *</label><br>
+            <input type="text" id="name" name="name" required></p>
+          <p><label for="email">Email *</label><br>
+            <input type="email" id="email" name="email" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Request Information</legend>
+          <p><label for="request">Request type *</label><br>
+            <select id="request" name="request" required>
+              <option value="">Choose a request type</option>
+              <option value="preorder">Pre-order</option>
+              <option value="question">General question</option>
+            </select></p>
+          <p><label for="pickup">Pickup date (for pre-orders)</label><br>
+            <input type="date" id="pickup" name="pickup"></p>
+          <p><label for="details">Item details or question *</label><br>
+            <textarea id="details" name="details" rows="4" required></textarea></p>
+          <p><label for="allergies">Allergy notes (optional)</label><br>
+            <textarea id="allergies" name="allergies" rows="3"></textarea></p>
+        </fieldset>
+        <button type="submit">Submit request</button>
+      </form>
+    </section>
+    <section>
+      <h2>Location and Hours</h2>
+      <p>Neighborhood storefront (address to be confirmed).</p>
+      <p>Sample hours: Monday-Saturday, 7 AM-4 PM; Sunday closed.</p>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery | Handmade for our community</p>
+  </footer>
+</body>
+</html>
