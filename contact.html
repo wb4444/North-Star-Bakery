@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | North Star Bakery</title>
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -23,7 +24,7 @@
       <h2>Send a Request</h2>
       <p>Required fields are marked with an asterisk (*).</p>
       <p>This demonstration form does not send requests to the bakery.</p>
-      <form action="#" method="post">
+      <form id="request-form" action="#" method="post">
         <fieldset>
           <legend>Contact Information</legend>
           <p><label for="name">Name *</label><br>
@@ -47,6 +48,7 @@
             <textarea id="allergies" name="allergies" rows="3"></textarea></p>
         </fieldset>
         <button type="submit">Submit request</button>
+        <p id="form-status" role="status"></p>
       </form>
     </section>
     <section>
